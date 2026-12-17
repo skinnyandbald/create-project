@@ -2,12 +2,7 @@
   "name": "{{PROJECT_NAME}}",
   "private": true,
   "engines": {
-    "node": ">=22.0.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "vite": "7.3.8"
-    }
+    "node": ">=22.12.0"
   },
   "overrides": {
     "vite": "7.3.8"
