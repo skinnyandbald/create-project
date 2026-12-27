@@ -83,6 +83,7 @@ In any Claude Code session:
 - `.coderabbit.yaml` - PR review config
 - `.github/workflows/` - Claude GitHub Actions
 - `.claudeignore` - Protect secrets from Claude
+- `security-profile.yml` - Answers for the security playbook, plus its rules in `CLAUDE.md` (Next.js and Laravel)
 
 ### Next.js Projects
 - Next.js 16 (App Router, Turbopack, proxy.ts)
