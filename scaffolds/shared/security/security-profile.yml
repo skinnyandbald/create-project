@@ -1,7 +1,7 @@
 # What this project needs from the security playbook:
 # https://github.com/skinnyandbald/github-defaults/blob/main/docs/security/playbook.md
 # Update it in the same PR that adds a login, a payment, an admin page or a link that works like a password.
-owner: ben            # or the client's name
+owner: TODO           # ben, or the client's name
 host: HOST
 login: LOGIN
 sensitive_data: false # payments or private data
