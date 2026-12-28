@@ -4,7 +4,7 @@ Opinionated project scaffolding tool with Claude Code integration.
 
 ## Prerequisites
 
-- Node.js >= 22
+- Node.js >= 22.12
 - pnpm
 
 ## Installation
