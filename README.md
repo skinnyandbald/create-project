@@ -97,6 +97,7 @@ In any Claude Code session:
 - Vitest (testing)
 - UI Kit: lucide, cva, clsx, tailwind-merge, sonner, next-themes, radix
 - `vercel.json` - Deployment config
+- `security-profile.yml` - Answers for the security playbook, plus its rules in `CLAUDE.md`
 
 #### Supabase variant (`--supabase`)
 
@@ -140,6 +141,7 @@ Skip with `--no-security` or decline the interactive prompt.
 - UI Kit: lucide, cva, clsx, tailwind-merge, sonner
 - Testing: Pest, Dusk, Pint, Larastan
 - Laravel AI Boost MCP
+- `security-profile.yml` - Answers for the security playbook, plus its rules in `CLAUDE.md`
 
 ### Discovery Projects
 - Requirements gathering commands

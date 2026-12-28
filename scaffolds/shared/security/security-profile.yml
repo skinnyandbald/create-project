@@ -1,0 +1,10 @@
+# What this project needs from the security playbook:
+# https://github.com/skinnyandbald/github-defaults/blob/main/docs/security/playbook.md
+# Update it in the same PR that adds a login, a payment, an admin page or a link that works like a password.
+owner: TODO           # ben, or the client's name
+host: HOST
+login: LOGIN
+sensitive_data: false # payments or private data
+admin_pages: false
+token_links: []       # pages whose address works like a password, such as /share
+tier: TIER            # basic or full; full if any answer above is yes
